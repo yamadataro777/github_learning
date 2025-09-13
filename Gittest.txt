@@ -10,4 +10,6 @@
 
 
 Nantehida
+<<<<<<< HEAD
 feature1でやった変更
+>>>>>>> feature2
